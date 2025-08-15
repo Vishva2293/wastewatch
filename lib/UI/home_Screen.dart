@@ -25,7 +25,7 @@ class _HomeScreenState extends State<HomeScreen> {
     WasteScanScreen(),
     InsightsScreen(),
     VoiceLoggingScreen(),
-    SettingsScreen(),
+    SettingsScreen() ,
   ];
 
   void _onNavTap(int index) {
